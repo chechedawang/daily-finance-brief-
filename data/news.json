@@ -1,0 +1,255 @@
+{
+  "version": "3.0.0",
+  "date": "2026年12月04日 Friday",
+  "total": 20,
+  "sources": [
+    {
+      "name": "钛媒体",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "爱范儿",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "华尔街见闻",
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global&limit=20&first_page=true (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))"
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "CNBC Tech",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "动点科技",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "TechCrunch",
+      "count": 15,
+      "error": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip sm…",
+      "time": "2026-12-04 08:35",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose e…",
+      "time": "2026-12-04 06:46",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+      "summary": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers am…",
+      "time": "2026-12-04 07:53",
+      "source": "CNBC Tech",
+      "category": "全球市场",
+      "lang": "en",
+      "color": "#6366f1"
+    },
+    {
+      "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+      "link": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作 · 全球 NAND 闪存营收单季创新高，出货容量环比只…",
+      "time": "2026-12-04 08:24",
+      "source": "爱范儿",
+      "category": "科技产业",
+      "lang": "zh",
+      "color": "#ef4444"
+    },
+    {
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "link": "https://sspai.com/post/119998",
+      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
+      "time": "2026-12-04 08:30",
+      "source": "少数派",
+      "category": "数字生活",
+      "lang": "zh",
+      "color": "#06b6d4"
+    },
+    {
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national securit…",
+      "time": "2026-12-04 09:57",
+      "source": "CNBC Tech",
+      "category": "全球市场",
+      "lang": "en",
+      "color": "#6366f1"
+    },
+    {
+      "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+      "link": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "编辑部的活现在都让它揽下来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "time": "2026-12-03 12:41",
+      "source": "爱范儿",
+      "category": "科技产业",
+      "lang": "zh",
+      "color": "#ef4444"
+    },
+    {
+      "title": "AI安全进入下半场，如何管住Agent？",
+      "link": "https://www.tmtpost.com/8228059.html",
+      "summary": "AI正在将网络安全攻防推向机器速度，而拥有自主行动能力的Agent，也成为企业安全治理的新对象。",
+      "time": "2026-12-04 11:11",
+      "source": "钛媒体",
+      "category": "科技产业",
+      "lang": "zh",
+      "color": "#10b981"
+    },
+    {
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Mus…",
+      "time": "2026-12-04 08:06",
+      "source": "The Verge",
+      "category": "科技产业",
+      "lang": "en",
+      "color": "#ec4899"
+    },
+    {
+      "title": "Congress to Jensen: Seriously?",
+      "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO …",
+      "time": "2026-12-04 05:36",
+      "source": "The Verge",
+      "category": "科技产业",
+      "lang": "en",
+      "color": "#ec4899"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI co…",
+      "time": "2026-12-04 06:22",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to b…",
+      "time": "2026-12-04 08:38",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "time": "2026-12-04 05:58",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms …",
+      "time": "2026-12-04 05:37",
+      "source": "CNBC Tech",
+      "category": "全球市场",
+      "lang": "en",
+      "color": "#6366f1"
+    },
+    {
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a …",
+      "time": "2026-12-04 07:49",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Go…",
+      "time": "2026-12-04 05:28",
+      "source": "The Verge",
+      "category": "科技产业",
+      "lang": "en",
+      "color": "#ec4899"
+    },
+    {
+      "title": "人形机器人，需要一道新的围栏",
+      "link": "https://www.tmtpost.com/8228220.html",
+      "summary": "随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。",
+      "time": "2026-12-04 10:47",
+      "source": "钛媒体",
+      "category": "科技产业",
+      "lang": "zh",
+      "color": "#10b981"
+    },
+    {
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehi…",
+      "time": "2026-12-04 08:38",
+      "source": "CNBC Tech",
+      "category": "全球市场",
+      "lang": "en",
+      "color": "#6366f1"
+    },
+    {
+      "title": "趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界",
+      "link": "https://www.tmtpost.com/8228438.html",
+      "summary": "“针对时间维度上的浪费问题，民航业早已有成熟的应对方式：超卖”",
+      "time": "2026-12-04 11:42",
+      "source": "钛媒体",
+      "category": "科技产业",
+      "lang": "zh",
+      "color": "#10b981"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huan…",
+      "time": "2026-12-04 08:14",
+      "source": "TechCrunch",
+      "category": "全球科技",
+      "lang": "en",
+      "color": "#3b82f6"
+    }
+  ],
+  "generated_at": "2026-12-04 12:53"
+}
