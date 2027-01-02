@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 移动端视口：让网页在手机上以合适的宽度显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- iOS Safari 全屏模式支持 -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>每日财经快报</title>
+
+    <!-- 内联 SVG 图标（📰），避免额外的 favicon 请求 -->
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB5PSIuOWVtIiBmb250LXNpemU9IjkwIj7wn5OwPC90ZXh0Pjwvc3ZnPg==">
+
+    <!-- 相对路径：站点可部署在任意子路径下 -->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+    <!-- ======== 顶部导航栏 ======== -->
+    <header class="header">
+        <div class="header-inner">
+            <div>
+                <div class="header-title">
+                    <span class="icon">📰</span>每日财经快报
+                </div>
+                <div class="header-date" id="headerDate"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======== 主内容区 ======== -->
+    <main class="main">
+
+        <!-- 状态栏（数据就绪后由 JS 显示） -->
+        <div class="stats-bar" id="statsBar" hidden>
+            <span>📊 共 <span class="count" id="newsCount">0</span> 条新闻</span>
+            <span class="stats-dot" id="statsDot"></span>
+            <span id="statsText" style="font-size:12px;"></span>
+        </div>
+
+        <!-- 搜索 + 筛选（数据就绪后由 JS 显示） -->
+        <div class="toolbar" id="toolbar" hidden>
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="search" id="searchInput" placeholder="搜索标题、来源、内容…" oninput="renderNews()">
+            </div>
+            <div class="filter-chips" id="filterChips">
+                <!-- JS 动态生成 -->
+            </div>
+        </div>
+
+        <!-- 新闻列表容器 -->
+        <div class="news-list" id="newsList"></div>
+
+        <!-- 底部 -->
+        <div class="footer">
+            每日财经快报 · 数据来自公开 RSS 源 · 每日 12:00 自动更新<br>
+            <span id="updatedAt"></span>
+        </div>
+    </main>
+
+    <!-- 构建时由 build.py 在此注入新闻数据（window.__NEWS_DATA__） -->
+    <script>window.__NEWS_DATA__={"version":"3.0.0","date":"2027年01月02日 Saturday","total":20,"sources":[{"name":"华尔街见闻","count":0,"error":"HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global&limit=20&first_page=true (Caused by NameResolutionError(\"HTTPSConnection(host='api-one.wallstcn.com', port=443): Failed to resolve 'api-one.wallstcn.com' ([Errno -2] Name or service not known)\"))"},{"name":"少数派","count":10,"error":null},{"name":"量子位","count":10,"error":null},{"name":"TechCrunch","count":15,"error":null},{"name":"钛媒体","count":15,"error":null},{"name":"爱范儿","count":15,"error":null},{"name":"动点科技","count":15,"error":null},{"name":"The Verge","count":10,"error":null},{"name":"CNBC Tech","count":15,"error":null}],"articles":[{"title":"OpenAI也在偷偷回传用户隐私数据……","link":"https://www.qbitai.com/2027/01/520518.html","summary":"敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。","time":"2027-01-01 15:35","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"把AI训疯的研究，顶会ICLR给全满分","link":"https://www.qbitai.com/2027/01/520618.html","summary":"岁月静好的数据也能训出“降临派”AI。","time":"2027-01-01 16:24","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了","link":"https://www.qbitai.com/2027/01/520603.html","summary":"16张卡单月抠出10万利润","time":"2027-01-01 16:22","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行","link":"https://www.qbitai.com/2027/01/520456.html","summary":"Siri这下怕是真要提前退休了。","time":"2027-01-01 15:31","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"The strongest El Niño in decades is set to push up shipping and food prices in 2027","link":"https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html","summary":"The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disru…","time":"2027-01-01 13:01","source":"CNBC Tech","category":"全球市场","lang":"en","color":"#6366f1"},{"title":"马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势","link":"https://www.tmtpost.com/8260200.html","summary":"2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。","time":"2027-01-02 09:52","source":"钛媒体","category":"科技产业","lang":"zh","color":"#10b981"},{"title":"越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器","link":"https://www.qbitai.com/2027/01/520542.html","summary":"刚道歉又翻车了……","time":"2027-01-01 15:36","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善","link":"https://www.qbitai.com/2027/01/520502.html","summary":"每天摄入的热量少了，身体里的什么变了？","time":"2027-01-01 15:33","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"本周看什么 | 最近值得一看的 9 部作品","link":"https://sspai.com/post/122079","summary":"☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护…","time":"2027-01-01 17:00","source":"少数派","category":"数字生活","lang":"zh","color":"#06b6d4"},{"title":"OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1","link":"https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html","summary":"The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will h…","time":"2027-01-02 01:22","source":"CNBC Tech","category":"全球市场","lang":"en","color":"#6366f1"},{"title":"本田在印度越来越卖不动，却越来越离不开印度","link":"https://www.tmtpost.com/8259805.html","summary":"本田在印度的市场份额已经接近历史低点，印度在本田全球制造与研发体系中的重要性，却有可能达到历史新高。","time":"2027-01-02 09:52","source":"钛媒体","category":"科技产业","lang":"zh","color":"#10b981"},{"title":"古巴的咖啡产业，为什么输给了蔗糖？","link":"https://www.tmtpost.com/8260224.html","summary":"巴西和哥伦比亚，为什么留住了咖啡？","time":"2027-01-02 09:51","source":"钛媒体","category":"科技产业","lang":"zh","color":"#10b981"},{"title":"Google raises Pixel 11 prices by up to $350","link":"https://www.theverge.com/tech/1063999/google-pixel-11-price-hike","summary":"Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,09…","time":"2027-01-02 02:03","source":"The Verge","category":"科技产业","lang":"en","color":"#ec4899"},{"title":"造车六年，富士康交了多少学费？","link":"https://www.tmtpost.com/8260225.html","summary":"照搬手机代工去北美接单，前几年为什么没走通？","time":"2027-01-02 09:49","source":"钛媒体","category":"科技产业","lang":"zh","color":"#10b981"},{"title":"10亿元砸下在华工厂后，三养为什么还卖“临期酱”？","link":"https://www.tmtpost.com/8260230.html","summary":"“火鸡面大王”，复刻不了自己。","time":"2027-01-02 09:49","source":"钛媒体","category":"科技产业","lang":"zh","color":"#10b981"},{"title":"App+1 | 光韵：让 Mac 的多屏亮度更好调节","link":"https://sspai.com/post/121503","summary":"怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文","time":"2027-01-02 11:02","source":"少数派","category":"数字生活","lang":"zh","color":"#06b6d4"},{"title":"Plaud says a hacker may have accessed your private recordings and conversations","link":"https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder","summary":"Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a …","time":"2027-01-02 05:08","source":"The Verge","category":"科技产业","lang":"en","color":"#ec4899"},{"title":"爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力","link":"https://www.qbitai.com/2027/01/520632.html","summary":"全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型","time":"2027-01-01 22:33","source":"量子位","category":"AI科技","lang":"zh","color":"#f59e0b"},{"title":"How to regain control of your feed if you’re sticking with social media","link":"https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/","summary":"Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready …","time":"2027-01-02 02:00","source":"TechCrunch","category":"全球科技","lang":"en","color":"#3b82f6"},{"title":"Anthropic says it ‘unintentionally’ sent chat and location data to a third party","link":"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift","summary":"Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fra…","time":"2027-01-02 00:56","source":"The Verge","category":"科技产业","lang":"en","color":"#ec4899"}],"generated_at":"2027-01-02 18:57"};</script>
+
+    <script src="static/app.js"></script>
+</body>
+</html>
